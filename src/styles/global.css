@@ -195,6 +195,14 @@ button {
 
 .sidebar-theme-btn {
   margin-left: auto;
+  border: 1px solid var(--border);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+}
+
+.sidebar-theme-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
 }
 
 .sidebar-nav {
