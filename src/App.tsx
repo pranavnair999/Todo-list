@@ -9,6 +9,8 @@ import {
   InboxIcon,
   MenuIcon,
   SearchIcon,
+  MoonIcon,
+  SunIcon,
 } from "./components/Icons";
 import { ShortcutsModal } from "./components/ShortcutsModal";
 import { Sidebar } from "./components/Sidebar";
@@ -66,7 +68,7 @@ export const App: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [priorityFilter, setPriorityFilter] = useState<Priority | "all">("all");
   const [sortBy, setSortBy] = useState<SortOption>("smart");
-  const [showCompleted, setShowCompleted] = useState(false);
+  const [showCompleted, setShowCompleted] = useState(true);
   const [selectedTaskId, setSelectedTaskId] = useState<string | null>(null);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
